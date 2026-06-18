@@ -3,5 +3,5 @@
 </p>
   
 <p align="center">
-  <a href="https://github.com/archeologists">main</a>
+  <a href="https://github.com/archaeologists">main</a>
 </p>
